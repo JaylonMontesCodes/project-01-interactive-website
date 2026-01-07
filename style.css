@@ -1,0 +1,41 @@
+body {
+  background-color: #2ecc71;
+  font-family: Microsoft GothicNeo, MS PGothic;
+}
+
+h1 {
+  color: #1e3a8a;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+  font-size: 24px;
+body {
+  background-color: #2ecc71;
+  font-family: Microsoft GothicNeo, MS PGothic;
+  text-align: center;
+}
+
+h1 {
+  color: #1e3a8a;
+}
+
+p {
+  font-size: 24px;
+}
+
+button {
+  padding: 15px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: black;
+  color: white;
+}
+
+button:hover {
+  background-color: #222;
+}
+
